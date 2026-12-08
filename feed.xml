@@ -5,13 +5,24 @@
   <id>https://tojimasaya.com/</id>
   <link rel="alternate" type="text/html" href="https://tojimasaya.com/"/>
   <link rel="self" type="application/atom+xml" href="https://tojimasaya.com/feed.xml"/>
-  <updated>2026-11-27T00:00:00+09:00</updated>
+  <updated>2026-12-08T00:00:00+09:00</updated>
   <author>
     <name>田路昌也 (Toji Masaya)</name>
     <uri>https://tojimasaya.com/about.html</uri>
   </author>
   <rights>© Toji Masaya</rights>
   <generator uri="https://tojimasaya.com/">tools/build-feeds.mjs</generator>
+  <entry>
+    <title>日本の「3割負担」と香港の「公費96%補助」。廣華醫院に救急入院して分かった、2つの医療制度のリアル</title>
+    <id>https://note.com/tojimasaya/n/n8a21d22cc0ff</id>
+    <link rel="alternate" type="text/html" href="https://note.com/tojimasaya/n/n8a21d22cc0ff"/>
+    <published>2026-12-08T00:00:00+09:00</published>
+    <updated>2026-12-08T00:00:00+09:00</updated>
+    <category term="note"/>
+    <summary type="text">2026年12月1日の朝3時ごろ、香港の自宅で意識を失って救急搬送されました。 前日に近所のクリニックでインフルエンザA型と診断されていたのですが、深夜に気分が悪くなって立ち上がったところで倒れ、…</summary>
+    <content type="html">&lt;p&gt;2026年12月1日の朝3時ごろ、香港の自宅で意識を失って救急搬送されました。 前日に近所のクリニックでインフルエンザA型と診断されていたのですが、深夜に気分が悪くなって立ち上がったところで倒れ、妻が救急車を呼んでくれたのです。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://note.com/tojimasaya/n/n8a21d22cc0ff&quot;&gt;note で読む →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>深圳HUAWEI旗艦店で新しい血圧計付 腕時計「WATCH D3」を体験</title>
     <id>https://note.com/tojimasaya/n/ncb8c33025fcc</id>
@@ -341,17 +352,5 @@
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://tojimasaya.com/assets/images/photo-notes/huanggang-old-and-future.jpg&quot; alt=&quot;歩道橋の上から望む皇崗口岸。手前に昔からある古めかしいイミグレの建物、その奥にうねる銀色の未来イミグレ。新旧がひとつの画に収まっている。Rokidグラスで撮影。&quot;&gt;&lt;/p&gt;
 &lt;p&gt;昨日、八月二十八日の金曜、山根さんと二人でいつものように皇崗から深圳へ渡ったのだが、九月は頭から後半まで日本に滞在するので、次に戻ってくる頃にはこの普段使いの国境——といっても香港と中国のあいだのイミグレだ——が新しいビルに変わっているかもしれず、つまり今のこれが最後の旧イミグレになる可能性があって、旧といってもテンポラリーに建てたプレハブのようなイミグレで、それでもそこそこしっかりしているのだけれど、実はいまの皇崗口岸には三つのイミグレビルが並んでいて、現役のこのプレハブ、真ん中には中国と聞いて誰もが思い浮かべるあの橙と黄の古めかしいビル、そしてその隣に超未来的な巨大ビル、という構成で、その未来ビルがいよいよここ数ヶ月のうちに使用開始になるという——少し前までは七月中と聞いていたから、遅れ気味なのかもしれない——ので、次にここを通るときには、プリンスエドワードから乗ってきたバスがそのまま未来ビルへ入り、ビル内のほんの数メートルで香港の出境も中国の入境も済んでしまう、そんなことになるのかもしれず、なにより嬉しいのは、いまの地下鉄七号線・皇崗口岸駅は現プレハブからそこそこ離れていて、電脳街を歩き倒したあとのあの距離が正直かなり体にこたえるのに、未来イミグレは地下鉄直結だという点で、ともあれこのプレハブも見納めかもしれないと記録を残しに行き、道中はいつものカメラではなく、ぜんぶRokidのグラスで撮ってきた——というわけで、何枚か、どうぞ見納めに。&lt;/p&gt;
 &lt;p&gt;中国・深圳（皇崗口岸）&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>血圧の警告と、ヨーグルトを育てる夏</title>
-    <id>https://tojimasaya.com/fragments/homemade-yogurt-blood-pressure.html</id>
-    <link rel="alternate" type="text/html" href="https://tojimasaya.com/fragments/homemade-yogurt-blood-pressure.html"/>
-    <published>2026-08-27T00:00:00+09:00</published>
-    <updated>2026-08-27T00:00:00+09:00</updated>
-    <category term="断章"/>
-    <summary type="text">七月から母が全面介護の施設に入居し、日本にいる間の私はすっかり一人暮らしになったのだが、その母の通院に付き添ったついでに自分も診てもらったら、…</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://tojimasaya.com/assets/images/photo-notes/yogurt-oidire-maker.jpg&quot; alt=&quot;OIDIRE と刻まれたヨーグルトメーカー。ガラスのドームの中で牛乳が黄金色に発酵し、机の上でモニターの光を背にしている。&quot;&gt;&lt;/p&gt;
-&lt;p&gt;七月から母が全面介護の施設に入居し、日本にいる間の私はすっかり一人暮らしになったのだが、その母の通院に付き添ったついでに自分も診てもらったら、血圧がなんと一八〇〜二〇〇もあって医者に「あなたのほうが危ないよ」と苦笑され、それで薬を処方してもらい、塩を控え、一日三十分は歩くよう心がけ始めたのだけれど、外食はうまくてもどうしても味が濃く塩が多いという当たり前のことをこの年になってようやく身をもって知り、料理が得意でもないのにエアフライヤーの類まで買い込んでは塩に頼らぬ工夫を凝らすうち、友人に勧められて始めたヨーグルト作りがこれがなかなか楽しく、日本なら明治の「おいしい牛乳」二七〇円ほどで、少し高いと思いつつギリシャ系のパルテノや抵抗力がつくというR-1を培養すると、買っていたものより格段にうまいのは牛乳のおかげだろうと思い、香港でも続けたくてタオバオでそこそこ人気のヨーグルトメーカーを一〇一元・二千数百円——日本製が一万五千円だったのを思えば破格で——手に入れたはいいが、今度は逆に香港では材料のほうが高く、あれこれ調べて選んだ明治の赤いパッケージ一リットル弱の濃厚なミルクはいいとして、肝心の種菌はパルテノもR-1も日系スーパーでも探さねば手に入らず高い、どうしたものかと思っていたら、この二千円ほどのOIDIRE——私にはどうしても「オイボレ」と読めてしまう——に乳酸菌のおまけが十回分（一袋十グラム）ついてきて、まずはこの十袋でミルクを育てることにし、一回で一リットル近くできるのを二日ほどかけて朝昼晩といただいている、そんな日々で、九月の頭にはまた日本へ帰り「おいしい牛乳」でR-1かパルテノを育てたいし、次の帰省は妻も一緒だが乳製品の得意でない彼女に食事は任せ、ヨーグルトは私の趣味として作ろうと思っていて、薬のおかげで血圧はぐんぐん下がっていまや一二〇を切るほど、やめるわけにはいかないがそこそこ落ち着いてきたのだから、これからは少しくらい味わって食べてもいいかな、と思っているこの頃である。&lt;/p&gt;
-&lt;p&gt;香港&lt;/p&gt;</content>
   </entry>
 </feed>

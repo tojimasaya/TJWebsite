@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T00:00:00+09:00",
+  "generatedAt": "2026-12-08T00:00:00+09:00",
   "count": 12,
   "feeds": {
     "atom": "/feed.xml",
@@ -7,6 +7,15 @@
     "fragments": "/feed-fragments.xml"
   },
   "items": [
+    {
+      "kind": "note",
+      "kindLabel": "note",
+      "title": "日本の「3割負担」と香港の「公費96%補助」。廣華醫院に救急入院して分かった、2つの医療制度のリアル",
+      "url": "https://note.com/tojimasaya/n/n8a21d22cc0ff",
+      "external": true,
+      "date": "2026-12-08",
+      "thumb": "https://assets.st-note.com/production/uploads/images/346437369/rectangle_large_type_2_dd456a9ffaa4d84ea0b128f47fbce33c.png?width=800"
+    },
     {
       "kind": "note",
       "kindLabel": "note",
@@ -105,15 +114,6 @@
       "external": false,
       "date": "2026-10-25",
       "thumb": "/assets/images/photo-notes/chater-road-190sl-hsbc.webp"
-    },
-    {
-      "kind": "note",
-      "kindLabel": "note",
-      "title": "新しい皇崗口岸へ。国境越えが楽になりました",
-      "url": "https://note.com/tojimasaya/n/n08457065ef18",
-      "external": true,
-      "date": "2026-10-21",
-      "thumb": "https://assets.st-note.com/production/uploads/images/326860875/rectangle_large_type_2_3ef445e7d878c6121815ecbc2244728c.png?width=800"
     }
   ]
 }
