@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-19T00:58:02Z",
+  "updated_at": "2026-12-09T17:35:00Z",
   "categories": {
     "camera": {
       "title": "Camera",
@@ -381,7 +381,7 @@
           "specs": [
             "512GB"
           ],
-          "description": "銀行アプリや本人確認など、止まると困る基幹用途を任せるメイン端末。多くのアプリはiPhoneで確実に検証され、ハード障害時も保証期間なら交換対応が早い。この安心感は金融まわりでは特に大きい。ただ、メインだから全部をiPhoneで済ませるわけではなく、カメラは専用機やXiaomiと使い分けている。OPPO Find N5を息子に譲ったため、現在の主力スマートフォンはiPhoneとXiaomiの2台体制。予備としてiPhone SE（第3世代）も保管している。次の折りたたみスマホは、どれにしようか思案中。",
+          "description": "銀行アプリや本人確認など、止まると困る基幹用途を任せるメイン端末。多くのアプリはiPhoneで確実に検証され、ハード障害時も保証期間なら交換対応が早い。この安心感は金融まわりでは特に大きい。ただ、メインだから全部をiPhoneで済ませるわけではなく、カメラは専用機やXiaomi、折りたたみはOPPO Find N6と使い分けている。現在の主力スマートフォンはiPhone 17 Pro・Xiaomi 17 Ultra by Leica・OPPO Find N6の3台体制。予備としてiPhone SE（第3世代）も保管している。",
           "comment": "📖 <a href=\"https://note.com/tojimasaya/n/nd229cd856751\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">【前編】iPhone 17 Pro検証：x2・x8は単なるクロップか？</a><br>📖 <a href=\"https://note.com/tojimasaya/n/n53df41f14082\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">【後編】iPhone 17 Pro vs Xiaomi 15 Ultra：生活と創造のあいだで揺れる2台体制</a>",
           "links": {
             "レビュー前編": "https://note.com/tojimasaya/n/nd229cd856751",
@@ -414,23 +414,27 @@
           "summary": "ライカ監修のカメラで、篝火や夜景の難しい光を撮る現行メイン機。"
         },
         {
-          "id": "oppo-find-n5",
-          "name": "OPPO Find N5",
-          "brand": "oppo",
-          "image": "/assets/images/gear/oppofindn5.jpg",
-          "status": "transferred",
-          "usage": "息子に譲渡済み",
+          "id": "oppo-find-n6",
+          "name": "OPPO Find N6",
+          "brand": "OPPO",
+          "image": "/assets/images/gear/oppofindn6.jpg",
+          "status": "available",
+          "is_new": true,
+          "new_label": "NEW 2026",
           "specs": [
-            "16GB",
-            "512GB"
+            "16GB / 512GB",
+            "開いた状態 約4.2mm",
+            "ペン収納ケース付き",
+            "Rokid AI Glasses接続先"
           ],
-          "description": "折りたたみスマホとしての大画面に加え、ColorOS 16以降はMac上で画面ミラーリングできるのが強み。AndroidだからApple連携から外れる、という不安をかなり薄めてくれた、タブレット代わりに使っていた一台。\n\n現在は息子に譲り、主力スマートフォンはiPhone 17 ProとXiaomi 17 Ultra by Leicaの2台体制になりました。予備としてiPhone SE（第3世代）も保管しています。次はどの折りたたみスマホにしようか、いまは思案中です。使ってきた記録として、紹介とレビューはここに残しておきます。",
-          "comment": "📖 <a href=\"https://note.com/tojimasaya/n/n82331875d2b8\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">O+ Connectで広がる可能性──OPPO Find N5とAppleデバイスの相互連携</a>",
+          "description": "これまで使っていたOPPO Find N5を息子に譲ったあと、次の折りたたみスマホとしてiPhone Duoも検討していたが、初代機ならではの粗削り感が気になり、最終的にN5の後継機であるOPPO Find N6を購入した。ペンが挿せる専用ケース付きで運用している。\n\nやはりOPPOは薄さが際立っていて、これまで何世代も折りたたみ機を作り続けてきた安心感がある。動作も非常に安定していて気に入っている。現在はRokid AI Glassesの接続先もこのFind N6へ切り替え、日々の主力として使っている。",
+          "comment": "📖 <a href=\"https://note.com/tojimasaya/n/n802d7acd7aeb\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">「Appleのエコシステム」はもう古い？ MacでAndroidを\"5画面\"操作できるOPPO Find N5が凄すぎた</a><br>📖 <a href=\"https://note.com/tojimasaya/n/n82331875d2b8\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">O+ Connectで広がる可能性──OPPO Find N5とAppleデバイスの相互連携</a>",
           "links": {
-            "Mac連携レビュー": "https://note.com/tojimasaya/n/n802d7acd7aeb",
-            "O+ Connect": "https://note.com/tojimasaya/n/n82331875d2b8"
+            "official": "https://www.oppo.com/jp/smartphones/series-find-n/find-n6/",
+            "前機種Find N5のMac連携レビュー": "https://note.com/tojimasaya/n/n802d7acd7aeb",
+            "前機種Find N5のO+ Connect": "https://note.com/tojimasaya/n/n82331875d2b8"
           },
-          "summary": "息子に譲り、主力スマホは現在2台体制。次の折りたたみを思案中。"
+          "summary": "薄さと安定感で選んだN5後継機。ペン収納ケース付きでRokidも接続。"
         },
         {
           "id": "mac-mini-m6",
@@ -463,9 +467,10 @@
           "specs": [
             "AIグラス",
             "カメラ搭載",
-            "翻訳・記録"
+            "翻訳・記録",
+            "OPPO Find N6接続"
           ],
-          "description": "Even G2を買う寸前から、カメラ搭載のRokidを選んだAIグラス。見たものをその場でAIに渡して、翻訳や記録の入力デバイスとして使う発想が中心。裸眼・コンタクト・モノビジョンとの相性や、自分専用AIへつなぐ自作アプリまで含めて試している。",
+          "description": "Even G2を買う寸前から、カメラ搭載のRokidを選んだAIグラス。見たものをその場でAIに渡して、翻訳や記録の入力デバイスとして使う発想が中心。裸眼・コンタクト・モノビジョンとの相性や、自分専用AIへつなぐ自作アプリまで含めて試している。現在はOPPO Find N6に接続して運用している。",
           "comment": "📖 <a href=\"https://note.com/tojimasaya/n/n949b2448e060\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">Rokidと暮らす① カメラで選んだ、AIグラス</a><br>📖 <a href=\"https://note.com/tojimasaya/n/n458a51095135\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">Rokidと暮らす② メガネを、人生の入力デバイスにする</a><br>📖 <a href=\"https://note.com/tojimasaya/n/n477f909ca135\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">Rokidと暮らす③ 見えるメガネの、見え方問題</a><br>📖 <a href=\"https://note.com/tojimasaya/n/n66116e302cfe\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">Rokidと暮らす④ メガネに、「母艦」を直結しました</a><br>📖 <a href=\"https://note.com/tojimasaya/n/nf8ecd411cc63\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">Rokidの「手元が見えない」を、貼る老眼レンズで解決してみた</a><br>📖 <a href=\"https://note.com/tojimasaya/n/n110bd76b29d3\" target=\"_blank\" rel=\"noopener\" class=\"note-link\">「撮影時のLEDを消したい」——Rokid AIグラスと、小さなシール</a>",
           "links": {
             "カメラで選んだAIグラス": "https://note.com/tojimasaya/n/n949b2448e060",
