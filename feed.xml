@@ -5,13 +5,24 @@
   <id>https://tojimasaya.com/</id>
   <link rel="alternate" type="text/html" href="https://tojimasaya.com/"/>
   <link rel="self" type="application/atom+xml" href="https://tojimasaya.com/feed.xml"/>
-  <updated>2026-12-08T00:00:00+09:00</updated>
+  <updated>2026-12-12T00:00:00+09:00</updated>
   <author>
     <name>田路昌也 (Toji Masaya)</name>
     <uri>https://tojimasaya.com/about.html</uri>
   </author>
   <rights>© Toji Masaya</rights>
   <generator uri="https://tojimasaya.com/">tools/build-feeds.mjs</generator>
+  <entry>
+    <title>楽天モバイル、海外で月10GB。それでも私がiPhoneにSIMを移さない理由</title>
+    <id>https://note.com/tojimasaya/n/nf69999cd71a7</id>
+    <link rel="alternate" type="text/html" href="https://note.com/tojimasaya/n/nf69999cd71a7"/>
+    <published>2026-12-12T00:00:00+09:00</published>
+    <updated>2026-12-12T00:00:00+09:00</updated>
+    <category term="note"/>
+    <summary type="text">いよいよiPhoneでも、Rakuten Linkが純正の電話アプリを「乗っ取れる」。Xで、そう喜んでいる方をずいぶん見かけました。 これでAndroidを手放して、iPhone一台にまとめられる。…</summary>
+    <content type="html">&lt;p&gt;いよいよiPhoneでも、Rakuten Linkが純正の電話アプリを「乗っ取れる」。Xで、そう喜んでいる方をずいぶん見かけました。 これでAndroidを手放して、iPhone一台にまとめられる。そう思った海外組の皆さん、ちょっと待ってください。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://note.com/tojimasaya/n/nf69999cd71a7&quot;&gt;note で読む →&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>日本の「3割負担」と香港の「公費96%補助」。廣華醫院に救急入院して分かった、2つの医療制度のリアル</title>
     <id>https://note.com/tojimasaya/n/n8a21d22cc0ff</id>
@@ -340,17 +351,5 @@
     <summary type="text">機内持ち込みは2個まで。そのアナウンスに素直に従おうとすると、買ったばかりのPeak Designのどちらかを預けることになります。カバーを掛ける人を笑っていた私が、96Lの折りたたみボストンにバックパックを収め、…</summary>
     <content type="html">&lt;p&gt;機内持ち込みは2個まで。そのアナウンスに素直に従おうとすると、買ったばかりのPeak Designのどちらかを預けることになります。カバーを掛ける人を笑っていた私が、96Lの折りたたみボストンにバックパックを収め、衣類を緩衝材にするまでの顛末。後半は、その機材を実際に使った兵庫・出石と神子畑の一日を。&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://note.com/tojimasaya/n/na8bf31aaa03c&quot;&gt;note で読む →&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>見納めのプレハブ国境と、うねる未来ビル</title>
-    <id>https://tojimasaya.com/fragments/huanggang-immigration-farewell.html</id>
-    <link rel="alternate" type="text/html" href="https://tojimasaya.com/fragments/huanggang-immigration-farewell.html"/>
-    <published>2026-08-28T00:00:00+09:00</published>
-    <updated>2026-08-28T00:00:00+09:00</updated>
-    <category term="断章"/>
-    <summary type="text">昨日、八月二十八日の金曜、山根さんと二人でいつものように皇崗から深圳へ渡ったのだが、九月は頭から後半まで日本に滞在するので、次に戻ってくる頃にはこの普段使いの国境——といっても香港と中国のあいだのイミグレだ——が新しい…</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://tojimasaya.com/assets/images/photo-notes/huanggang-old-and-future.jpg&quot; alt=&quot;歩道橋の上から望む皇崗口岸。手前に昔からある古めかしいイミグレの建物、その奥にうねる銀色の未来イミグレ。新旧がひとつの画に収まっている。Rokidグラスで撮影。&quot;&gt;&lt;/p&gt;
-&lt;p&gt;昨日、八月二十八日の金曜、山根さんと二人でいつものように皇崗から深圳へ渡ったのだが、九月は頭から後半まで日本に滞在するので、次に戻ってくる頃にはこの普段使いの国境——といっても香港と中国のあいだのイミグレだ——が新しいビルに変わっているかもしれず、つまり今のこれが最後の旧イミグレになる可能性があって、旧といってもテンポラリーに建てたプレハブのようなイミグレで、それでもそこそこしっかりしているのだけれど、実はいまの皇崗口岸には三つのイミグレビルが並んでいて、現役のこのプレハブ、真ん中には中国と聞いて誰もが思い浮かべるあの橙と黄の古めかしいビル、そしてその隣に超未来的な巨大ビル、という構成で、その未来ビルがいよいよここ数ヶ月のうちに使用開始になるという——少し前までは七月中と聞いていたから、遅れ気味なのかもしれない——ので、次にここを通るときには、プリンスエドワードから乗ってきたバスがそのまま未来ビルへ入り、ビル内のほんの数メートルで香港の出境も中国の入境も済んでしまう、そんなことになるのかもしれず、なにより嬉しいのは、いまの地下鉄七号線・皇崗口岸駅は現プレハブからそこそこ離れていて、電脳街を歩き倒したあとのあの距離が正直かなり体にこたえるのに、未来イミグレは地下鉄直結だという点で、ともあれこのプレハブも見納めかもしれないと記録を残しに行き、道中はいつものカメラではなく、ぜんぶRokidのグラスで撮ってきた——というわけで、何枚か、どうぞ見納めに。&lt;/p&gt;
-&lt;p&gt;中国・深圳（皇崗口岸）&lt;/p&gt;</content>
   </entry>
 </feed>

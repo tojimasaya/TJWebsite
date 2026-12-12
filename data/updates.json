@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:00:00+09:00",
+  "generatedAt": "2026-12-12T00:00:00+09:00",
   "count": 12,
   "feeds": {
     "atom": "/feed.xml",
@@ -7,6 +7,15 @@
     "fragments": "/feed-fragments.xml"
   },
   "items": [
+    {
+      "kind": "note",
+      "kindLabel": "note",
+      "title": "楽天モバイル、海外で月10GB。それでも私がiPhoneにSIMを移さない理由",
+      "url": "https://note.com/tojimasaya/n/nf69999cd71a7",
+      "external": true,
+      "date": "2026-12-12",
+      "thumb": "https://assets.st-note.com/production/uploads/images/348478400/rectangle_large_type_2_4a48a18cb06be8143c4995102dffc043.png?width=800"
+    },
     {
       "kind": "note",
       "kindLabel": "note",
@@ -105,15 +114,6 @@
       "external": true,
       "date": "2026-11-02",
       "thumb": "https://assets.st-note.com/production/uploads/images/331308093/rectangle_large_type_2_92b1424f8eadc52b29cc2e94de418cfd.jpeg?width=800"
-    },
-    {
-      "kind": "fragment",
-      "kindLabel": "断章",
-      "title": "一つ年上の190 SLと、二台のF40",
-      "url": "/fragments/chater-road-classic-cars-190sl.html",
-      "external": false,
-      "date": "2026-10-25",
-      "thumb": "/assets/images/photo-notes/chater-road-190sl-hsbc.webp"
     }
   ]
 }
