@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:00:00+09:00",
+  "generatedAt": "2026-12-18T00:00:00+09:00",
   "count": 12,
   "feeds": {
     "atom": "/feed.xml",
@@ -7,6 +7,15 @@
     "fragments": "/feed-fragments.xml"
   },
   "items": [
+    {
+      "kind": "drone",
+      "kindLabel": "DRONE.jp",
+      "title": "台湾でドローンを飛ばす前に。外国人向け認可申請、支払票を手にするまで [田路昌也の中国・香港ドローン便り]Vol.71",
+      "url": "https://drone.jp/column/20261218090048130909.html",
+      "external": true,
+      "date": "2026-12-18",
+      "thumb": "https://drone.jp/wp-content/uploads/tohzi_71_toptNu3KXMx.jpg"
+    },
     {
       "kind": "note",
       "kindLabel": "note",
@@ -105,15 +114,6 @@
       "external": true,
       "date": "2026-11-05",
       "thumb": "https://assets.st-note.com/production/uploads/images/332493999/rectangle_large_type_2_b4d28b4d9f2bf8773484987845a0f5ab.png?width=800"
-    },
-    {
-      "kind": "note",
-      "kindLabel": "note",
-      "title": "7連敗のあと、ボールペンで17連勝した。30年前のマカオの話",
-      "url": "https://note.com/tojimasaya/n/ncc9aacfc1264",
-      "external": true,
-      "date": "2026-11-02",
-      "thumb": "https://assets.st-note.com/production/uploads/images/331308093/rectangle_large_type_2_92b1424f8eadc52b29cc2e94de418cfd.jpeg?width=800"
     }
   ]
 }
