@@ -36,6 +36,7 @@ OUT_DIR = ROOT / "assets/og/cards"
 MANIFEST = OUT_DIR / "manifest.json"
 W, H = 1200, 630
 MARGIN = 64
+DEFAULT_POSITION_Y = 0.42  # 従来の配置。断章の ogPositionY は上端 0 から下端 1 まで。
 
 FONT_CANDIDATES = [
     ("/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc", 0),
@@ -103,7 +104,7 @@ def wrap(draw, text: str, font, max_width: int, max_lines: int) -> list[str]:
     return lines
 
 
-def cover(image: Image.Image, width: int, height: int) -> Image.Image:
+def cover(image: Image.Image, width: int, height: int, position_y: float = DEFAULT_POSITION_Y) -> Image.Image:
     src_ratio = image.width / image.height
     dst_ratio = width / height
     if src_ratio > dst_ratio:
@@ -114,7 +115,7 @@ def cover(image: Image.Image, width: int, height: int) -> Image.Image:
         new_h = int(round(width / src_ratio))
     resized = image.resize((new_w, new_h), Image.LANCZOS)
     left = (new_w - width) // 2
-    top = int((new_h - height) * 0.42)  # 少し上寄りに切る（空より被写体を残す）
+    top = int((new_h - height) * position_y)
     return resized.crop((left, top, left + width, top + height))
 
 
@@ -131,9 +132,10 @@ def gradient_overlay() -> Image.Image:
     return overlay.resize((W, H))
 
 
-def draw_card(photo_path: Path, eyebrow: str, title: str, footer: str, out_path: Path) -> None:
+def draw_card(photo_path: Path, eyebrow: str, title: str, footer: str, out_path: Path,
+              position_y: float = DEFAULT_POSITION_Y) -> None:
     with Image.open(photo_path) as src:
-        photo = cover(src.convert("RGB"), W, H)
+        photo = cover(src.convert("RGB"), W, H, position_y)
 
     shade = Image.new("RGB", (W, H), (12, 12, 14))
     card = Image.composite(shade, photo, gradient_overlay())
@@ -230,8 +232,12 @@ def main() -> None:
         if not photo.exists():
             photo = ROOT / item["image"]
         date = item.get("date") or ""
+        position_y = item.get("ogPositionY", DEFAULT_POSITION_Y)
+        if not isinstance(position_y, (float, int)) or not 0 <= position_y <= 1:
+            raise ValueError(f"{slug} の ogPositionY は 0〜1 で指定してください")
         jobs.append({
             "photo": photo,
+            "position_y": position_y,
             "eyebrow": f"断章　{date}" if date else "断章",
             "title": item.get("title") or "",
             "footer": "tojimasaya.com",
@@ -249,7 +255,8 @@ def main() -> None:
         todo = [j for j in jobs if not j["out"].exists()]
     if not CHECK_ONLY:
         for job in todo:
-            draw_card(job["photo"], job["eyebrow"], job["title"], job["footer"], job["out"])
+            draw_card(job["photo"], job["eyebrow"], job["title"], job["footer"], job["out"],
+                      position_y=job.get("position_y", DEFAULT_POSITION_Y))
         if todo or not MANIFEST.exists():
             MANIFEST.parent.mkdir(parents=True, exist_ok=True)
             MANIFEST.write_text(
