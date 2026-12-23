@@ -5,13 +5,25 @@
   <id>https://tojimasaya.com/fragments.html</id>
   <link rel="alternate" type="text/html" href="https://tojimasaya.com/"/>
   <link rel="self" type="application/atom+xml" href="https://tojimasaya.com/feed-fragments.xml"/>
-  <updated>2026-11-16T00:00:00+09:00</updated>
+  <updated>2026-12-15T00:00:00+09:00</updated>
   <author>
     <name>田路昌也 (Toji Masaya)</name>
     <uri>https://tojimasaya.com/about.html</uri>
   </author>
   <rights>© Toji Masaya</rights>
   <generator uri="https://tojimasaya.com/">tools/build-feeds.mjs</generator>
+  <entry>
+    <title>桃園で一杯、姫路で一枚</title>
+    <id>https://tojimasaya.com/fragments/taoyuan-himeji.html</id>
+    <link rel="alternate" type="text/html" href="https://tojimasaya.com/fragments/taoyuan-himeji.html"/>
+    <published>2026-12-15T00:00:00+09:00</published>
+    <updated>2026-12-15T00:00:00+09:00</updated>
+    <category term="断章"/>
+    <summary type="text">香港から姫路の実家へ帰るのに、まず台湾で何を食べるかが決まっていて、台北の桃園空港で乗り継ぐとなると、どうしてもキャセイのラウンジで牛肉麺が食べたいものだから、香港からの機内食には手をつけず、桃園に着くと、…</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://tojimasaya.com/assets/images/photo-notes/taoyuan-himeji.jpg&quot; alt=&quot;機窓の下に香港国際空港の滑走路と、キャセイの緑の尾翼が並ぶ&quot;&gt;&lt;/p&gt;
+&lt;p&gt;香港から姫路の実家へ帰るのに、まず台湾で何を食べるかが決まっていて、台北の桃園空港で乗り継ぐとなると、どうしてもキャセイのラウンジで牛肉麺が食べたいものだから、香港からの機内食には手をつけず、桃園に着くと、丼の真ん中に青菜がでんと横たわった牛肉麺を一杯いただき、食べるたびに、やっぱり牛肉麺はここのがいちばんうまいなあと思うのであって、私の中ではこの一杯が香港のラウンジの担々麺とワンタン麺を完全に追い抜いてしまったのだが、関空からバスで三宮へ出て、新快速で姫路にたどり着くと、まあ寒いこと、今年は実家で年を越すのだから、何もこんなに震えながら撮らなくてもよさそうなものを、駅のキャッスルビューに上がって、まっすぐ延びる大手前通りの先に白く浮かぶ姫路城を、やっぱり一枚撮ってしまうのだった。&lt;/p&gt;
+&lt;p&gt;香港・桃園・姫路&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>獅子の横顔と、知らなかった啟德</title>
     <id>https://tojimasaya.com/fragments/kai-tak-lion-rock.html</id>
@@ -359,17 +371,5 @@
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://tojimasaya.com/assets/images/photo-notes/himeji-neighborhood-yakitori.jpg&quot; alt=&quot;白い皿に串打ちされた焼鳥が並び、香ばしい焼き目がついている様子&quot;&gt;&lt;/p&gt;
 &lt;p&gt;何度も前を通っていた近所の焼鳥屋にようやく入ったら、串打ちも焼き方もこちらの出遅れを叱るほどきちんとしていて、昨日初めて行った店なのに、帰るころにはもう昔から損をしていた気分になっていた。&lt;/p&gt;
 &lt;p&gt;兵庫・姫路&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>姫路城、薪能の夜</title>
-    <id>https://tojimasaya.com/fragments/himeji-castle-takigi-noh.html</id>
-    <link rel="alternate" type="text/html" href="https://tojimasaya.com/fragments/himeji-castle-takigi-noh.html"/>
-    <published>2026-05-22T00:00:00+09:00</published>
-    <updated>2026-05-22T00:00:00+09:00</updated>
-    <category term="断章"/>
-    <summary type="text">夜八時の三の丸広場で、薪の火と提灯と青く浮かぶ姫路城を同じ画面に入れてしまうと、能の物語を見に来たはずのこちらが、いつの間にか城に見下ろされる側の登場人物になっていた。</summary>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://tojimasaya.com/assets/images/photo-notes/himeji-castle-takigi-noh.jpg&quot; alt=&quot;姫路城の天守の下、三の丸広場で薪能の舞台が行われている夜景&quot;&gt;&lt;/p&gt;
-&lt;p&gt;夜八時の三の丸広場で、薪の火と提灯と青く浮かぶ姫路城を同じ画面に入れてしまうと、能の物語を見に来たはずのこちらが、いつの間にか城に見下ろされる側の登場人物になっていた。&lt;/p&gt;
-&lt;p&gt;兵庫・姫路城 三の丸広場&lt;/p&gt;</content>
   </entry>
 </feed>

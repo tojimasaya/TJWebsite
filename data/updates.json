@@ -17,6 +17,15 @@
       "thumb": "https://drone.jp/wp-content/uploads/tohzi_71_toptNu3KXMx.jpg"
     },
     {
+      "kind": "fragment",
+      "kindLabel": "断章",
+      "title": "桃園で一杯、姫路で一枚",
+      "url": "/fragments/taoyuan-himeji.html",
+      "external": false,
+      "date": "2026-12-15",
+      "thumb": "/assets/images/photo-notes/taoyuan-himeji.webp"
+    },
+    {
       "kind": "note",
       "kindLabel": "note",
       "title": "楽天モバイル、海外で月10GB。それでも私がiPhoneにSIMを移さない理由",
@@ -105,15 +114,6 @@
       "external": false,
       "date": "2026-11-11",
       "thumb": "/assets/images/photo-notes/central-walk-incense.webp"
-    },
-    {
-      "kind": "note",
-      "kindLabel": "note",
-      "title": "香港カメラショップシリーズ 第5回 〜Panda Camera-Repair Service〜",
-      "url": "https://note.com/tojimasaya/n/n8d71a5531f5c",
-      "external": true,
-      "date": "2026-11-05",
-      "thumb": "https://assets.st-note.com/production/uploads/images/332493999/rectangle_large_type_2_b4d28b4d9f2bf8773484987845a0f5ab.png?width=800"
     }
   ]
 }
