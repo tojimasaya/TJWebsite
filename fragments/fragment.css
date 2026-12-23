@@ -26,18 +26,15 @@
 .fp-sides img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 8px; border: 1px solid var(--border-color); background: var(--hover-color); }
 .fp-sides figcaption { font-family: var(--primary-font); font-size: 0.72rem; color: var(--text-lighter); margin-top: 6px; line-height: 1.6; }
 
-/* 桃園で一杯、姫路で一枚。横位置の2枚と、姫路城の縦位置の1枚を全画面で並べる。 */
-.fp-sides img[src$="/taoyuan-himeji-castle.jpg"] { aspect-ratio: auto; object-fit: contain; }
-.fp:has(> .fp-figure img[src$="/taoyuan-himeji.jpg"]) {
+/* 桃園で一杯、姫路で一枚。左に姫路城、右に香港と桃園を並べる。 */
+.fp:has(> .fp-figure img[src$="/taoyuan-himeji-castle.jpg"]) {
   --photo-gap: clamp(6px, 1.45vw, 10px);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   column-gap: var(--photo-gap);
   & > * { grid-column: 1 / -1; min-width: 0; width: 100%; }
-  & > .fp-figure { grid-area: 2 / 1; align-self: start; }
-  & > .fp-sides { display: contents; }
-  & .fp-sides figure:first-child { grid-area: 3 / 1; align-self: end; margin-top: var(--photo-gap); }
-  & .fp-sides figure:last-child { grid-area: 2 / 2 / 4 / 3; align-self: center; }
+  & > .fp-figure { grid-area: 2 / 1; align-self: center; }
+  & > .fp-sides { grid-area: 2 / 2; grid-template-columns: 1fr; gap: var(--photo-gap); margin-top: 0; align-self: center; }
   & figure { position: relative; min-width: 0; }
   & figure img { aspect-ratio: auto; border-radius: 7px; }
   & figcaption {

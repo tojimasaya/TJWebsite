@@ -7,15 +7,26 @@
     "date": "2026年12月15日",
     "body": "香港から姫路の実家へ帰るのに、まず台湾で何を食べるかが決まっていて、台北の桃園空港で乗り継ぐとなると、どうしてもキャセイのラウンジで牛肉麺が食べたいものだから、香港からの機内食には手をつけず、桃園に着くと、丼の真ん中に青菜がでんと横たわった牛肉麺を一杯いただき、食べるたびに、やっぱり牛肉麺はここのがいちばんうまいなあと思うのであって、私の中ではこの一杯が香港のラウンジの担々麺とワンタン麺を完全に追い抜いてしまったのだが、関空からバスで三宮へ出て、新快速で姫路にたどり着くと、まあ寒いこと、今年は実家で年を越すのだから、何もこんなに震えながら撮らなくてもよさそうなものを、駅のキャッスルビューに上がって、まっすぐ延びる大手前通りの先に白く浮かぶ姫路城を、やっぱり一枚撮ってしまうのだった。",
     "homeLead": "香港から姫路の実家へ帰るのに、まず台湾で何を食べるかが決まっている。",
-    "image": "assets/images/photo-notes/taoyuan-himeji.jpg",
-    "imageWebp": "assets/images/photo-notes/taoyuan-himeji.webp",
-    "imageWebpSmall": "assets/images/photo-notes/taoyuan-himeji-720.webp",
-    "thumbnailWebp": "assets/images/photo-notes/taoyuan-himeji-thumb.webp",
-    "width": 1800,
-    "height": 1350,
-    "alt": "機窓の下に香港国際空港の滑走路と、キャセイの緑の尾翼が並ぶ",
-    "caption": "08:18　香港を飛び立つ",
+    "image": "assets/images/photo-notes/taoyuan-himeji-castle.jpg",
+    "imageWebp": "assets/images/photo-notes/taoyuan-himeji-castle.webp",
+    "imageWebpSmall": "assets/images/photo-notes/taoyuan-himeji-castle-720.webp",
+    "thumbnailWebp": "assets/images/photo-notes/taoyuan-himeji-castle-thumb.webp",
+    "width": 1355,
+    "height": 1800,
+    "alt": "姫路駅前を行き交うバスと街路樹のイルミネーション、その先にライトアップされた姫路城",
+    "caption": "17:26　姫路駅のキャッスルビューから",
     "sideFrames": [
+      {
+        "image": "assets/images/photo-notes/taoyuan-himeji.jpg",
+        "imageWebp": "assets/images/photo-notes/taoyuan-himeji.webp",
+        "imageWebpSmall": "assets/images/photo-notes/taoyuan-himeji-720.webp",
+        "thumbnailWebp": "assets/images/photo-notes/taoyuan-himeji-thumb.webp",
+        "width": 1800,
+        "height": 1350,
+        "alt": "機窓の下に香港国際空港の滑走路と、キャセイの緑の尾翼が並ぶ",
+        "caption": "08:18　香港を飛び立つ",
+        "title": "08:18　香港を飛び立つ"
+      },
       {
         "image": "assets/images/photo-notes/taoyuan-himeji-beef-noodles.jpg",
         "imageWebp": "assets/images/photo-notes/taoyuan-himeji-beef-noodles.webp",
@@ -26,17 +37,6 @@
         "alt": "赤褐色のスープの中央に青菜と刻みねぎがのった、キャセイラウンジの牛肉麺",
         "caption": "09:52　桃園のキャセイラウンジで一杯",
         "title": "09:52　桃園のキャセイラウンジで一杯"
-      },
-      {
-        "image": "assets/images/photo-notes/taoyuan-himeji-castle.jpg",
-        "imageWebp": "assets/images/photo-notes/taoyuan-himeji-castle.webp",
-        "imageWebpSmall": "assets/images/photo-notes/taoyuan-himeji-castle-720.webp",
-        "thumbnailWebp": "assets/images/photo-notes/taoyuan-himeji-castle-thumb.webp",
-        "width": 1355,
-        "height": 1800,
-        "alt": "姫路駅前を行き交うバスと街路樹のイルミネーション、その先にライトアップされた姫路城",
-        "caption": "17:26　姫路駅のキャッスルビューから",
-        "title": "17:26　姫路駅のキャッスルビューから"
       }
     ]
   },
