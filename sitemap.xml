@@ -2163,6 +2163,17 @@
 <!-- fragments:auto:start -->
   <!-- 断章の個別ページ（tools/build-fragments.mjs が生成。手で編集しない） -->
   <url>
+    <loc>https://tojimasaya.com/fragments/taoyuan-himeji.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://tojimasaya.com/assets/images/photo-notes/taoyuan-himeji.jpg</image:loc>
+      <image:title>桃園で一杯、姫路で一枚</image:title>
+      <image:caption>機窓の下に香港国際空港の滑走路と、キャセイの緑の尾翼が並ぶ</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://tojimasaya.com/fragments/kai-tak-lion-rock.html</loc>
     <lastmod>2026-11-16</lastmod>
     <changefreq>monthly</changefreq>
